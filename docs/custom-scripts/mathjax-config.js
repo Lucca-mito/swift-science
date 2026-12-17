@@ -1,3 +1,0 @@
-MathJax = {
-  tex: { inlineMath: [['$', '$']] }
-};
